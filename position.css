@@ -1,0 +1,159 @@
+
+
+
+/*
+   *Everything HTML element on a page is positioned based on CSS rules.
+
+   * There are five main positioning types, 
+    (1). static
+    (2). relative
+    (3). absolute
+    (4). fixed
+    (5). sticky
+*/
+
+/* .box{
+    width: 200px;
+    height: 100px;
+    background: lightcoral;
+  position: static;
+  */
+
+
+/* Relative Positioning */
+/* The element stays in normal document flow, but you can shift it using :
+    * top
+    * left
+    * right
+    *bottom
+*/ 
+
+
+/* .relative-box{
+    width:200px;
+    height:100px;
+    background:brown;
+    position:relative;
+    top:20px;
+    left: 40px;
+    
+} */
+
+/* Absolute Positioning */
+/* The Element is removed from the normal flow and positioned relative to the nearest positioned ancestor */
+
+/* .abs-box{
+    width:150px;
+    height: 80px;
+    background: brown;
+    color: aqua;
+    position:absolute;
+    top: 30px;
+    left: 50pox;
+} */
+
+/* .parent{
+    position:relative;
+    width: 500px;
+    height:200px;
+    border:7px solid brown
+} */
+
+/* .child-top-left{
+    position:absolute;
+    width: 45px;
+    height: 20px;
+    background-color:blanchedalmond;
+     margin-top: 10px;
+    margin-left: 10px;
+    /* top:10px;
+    left:10px; */
+
+
+/* .child-to-right{
+    position:absolute;
+    width: 50px;
+    height: 20px;
+    background-color:blanchedalmond;
+    right: 10px;
+    top: 10px;
+} */
+
+/* .child-center{
+    position:absolute;
+    width: 50px;
+    height: 20px;
+    background-color: blanchedalmond;
+    top: 45%;
+    right: 50%;
+} */
+
+/* .child-bottom-left{
+    position:absolute;
+    width: 50px;
+    height: 20px;
+    background-color:blanchedalmond;
+    left: 10px;
+    bottom: 10px;
+} */
+
+/* .child-bottom-right{
+    position:absolute;
+    width: 45px;
+    height:17px;
+    background-color:blanchedalmond;
+    bottom:10px;
+    right:10px; 
+}   */
+
+.btn:active{
+    transform: scale(1.3);
+    background: red;
+}
+
+/*! :focus when input is focused */
+
+input:focus{
+    border: 2px solid blue;
+    outline: none;
+}
+
+/* ! :focus-visible keyboad-based focus */
+
+button:focus-Visible{
+    outline:3px solid orange;
+}
+
+/* :link unvisited links */
+
+a:link{
+    color:blue;
+}
+
+/* ! :visited link */
+a:visited{
+    color: green;
+}
+
+/* STRUCTURAL / POSITION PSEUDO-CLASSES */
+/* These select elements based on their position in the parent. */
+
+p:first-child{
+    color: red;
+}
+p:last-child{
+    color:blue;
+}
+
+li:first-child{
+    color:brown;
+}
+
+
+li:nth-child(3){
+    color:green,
+}
+
+li:last-child{
+    color:aqua;
+}

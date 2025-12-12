@@ -1,0 +1,144 @@
+/* .container P{
+    color: green
+} */
+
+/* Any elementinside */
+/* .card p, .content P{
+    font-size: 24px;
+    color: brown;
+    font-weight: bolder;
+    
+} */
+
+/* css child combinator */
+
+/* .container > p, ul li > p{
+    /* color: indianred
+} */
+
+/* h2 + P,p, div + p{
+    color: blue;
+    font-weight: bold
+} */
+
+/* h2 ~ p{
+    color: red;
+    font-style: italic;
+}  */
+
+/* **** CSS (background-color) property. */
+
+/* .color-demo{
+    padding: 30px;
+    text-align: center;
+    color: royalblue;
+    margin:50px auto;
+
+} */
+
+/* .solid-bg{
+    background-color: #549E43;
+} */
+
+/* ** Linear Gradient IN CSS */ */
+/* A Linear gradient is a type off image defined in CSS that creates a smooth, continous, transition between two, or more colors along a straight line.
+! [NOTE] it is a powerful, flexible, and performant way to add colorful backgrounds to elements without needing to use external image file (Like JPEGs).
+
+
+/* .gradient-b */
+/* background:liner-gradient(to right red, blue, yellow);   */
+/* background-image: linear-gradient(360deg, red, blue, yellow)
+}    
+
+/* .simple-image{
+    background-image: url(fr.jpg);
+    width: 100%;
+    height: 300px;
+    background-repeat: no-repeat;
+} */
+
+/* body{
+    padding:0;
+    margin:0;
+    background-image: url(fr.jpg);
+    background-repeat: no repeat;
+    background-size:cover;
+    background-position:center;
+    background-attachment: fixed
+} */
+
+
+
+
+/* h1{
+    font-family: 'Roboto', sans-serif;
+    font-weight: 900;
+    color: #7A6C5C;
+    text-align: center;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+} */
+
+/* h2{
+    height: 2px weight;
+    size: 10px;
+    color:black;
+    padding:20px;
+    
+    
+} */
+
+/* div{
+    background-color: aqua;
+
+} */
+
+/* .examples-container{
+    background: rgb(143, 237, 229);
+    padding: 25px;
+    margin: 20px 0;
+    border-radius: 10px;
+} */
+
+
+/* .font-sizing{
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    background:aqua;
+    font-size: 2em;
+    
+} */
+
+/* .font-sizing{
+    font-size:2rem;
+    font-weight: 200px;
+    font-style:italic;
+} */
+
+/* .colorful-text{
+    color:black;
+    background-color:aquamarine;
+    padding: 20px;
+    border-radius:10px;
+} */
+
+/* .aligned-text{
+    alignmed-text:justify;
+    color:aqua;
+} */
+/* .decorated-text{
+    text-decoration: underline dotted #7D5CF6;
+    text-transform: capitalize
+} */
+
+/* .spaced-text{
+    letter-spacing: 2px;
+    line-height: 2;
+    background-color:aqua;
+    padding: 15px;
+} */
+
+/* .tight{
+    letter-spacing: -0.5px;
+    font-weight: bold;
+    color:aquamarine
+}  */
